@@ -1,4 +1,4 @@
-### Tips for Efficient Balisc/Scilab 6.x Coding
+### Hints for Efficient Balisc/Scilab 6.x Coding
 * Use `type` instead of `typeof`, whenever possible.
 * Use `nargin`, `nargout` instead of `argn`.
 * Use `x==[]` instead of `isempty(x)`, whenever possible.
