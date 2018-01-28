@@ -7,5 +7,5 @@
 * Use `length(x)` instead of `size(x,'*')`, whenever possible.
 * Use `x(length(x))` or `x(size(x,'*')` instead of `x($)`, whenever possible.
 * Use `&&`, `||` instead of `&`, `|`, whenever possible.
-* Use `~(A || B)` instead of `~A && ~B` (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
-* Use `~(A && B)` instead of `~A || ~B` (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
+* Use `~(A || B)` instead of `~A && ~B`, whenever possible (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
+* Use `~(A && B)` instead of `~A || ~B`, whenever possible (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
