@@ -9,3 +9,8 @@
 * Use `&&`, `||` instead of `&`, `|`, whenever possible.
 * Use `~(A || B)` instead of `~A && ~B` (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
 * Use `~(A && B)` instead of `~A || ~B` (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
+
+### Predefined (and Protected) Variables Unique to Balisc
+- **`%balisc`**
+
+   Useful to check whether its _Balisc_, e.g. use `exists("%balisc")`.
