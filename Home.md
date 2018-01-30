@@ -13,4 +13,4 @@
 ### Predefined (and Protected) Variables Unique to Balisc
 - **`%balisc`**
 
-   Useful to check whether its _Balisc_, e.g. use `exists("%balisc")`.
+   Useful to check whether it is _Balisc_, e.g. use `exists("%balisc")`.
