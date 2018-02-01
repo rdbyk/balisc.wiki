@@ -10,6 +10,7 @@
 * Use `~(A || B)` instead of `~A && ~B` (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
 * Use `~(A && B)` instead of `~A || ~B` (cf. [De Morgan's Laws](https://en.wikipedia.org/wiki/De_Morgan%27s_laws)).
 * Use `execstr` instead of `evstr`, whenever possible.
+* Use `tokens` instead of `strsplit`, whenever possible.
 
 ### Predefined (and Protected) Variables Unique to Balisc
 - **`%balisc`**
