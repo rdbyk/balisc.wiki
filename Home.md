@@ -12,6 +12,7 @@
 * Use `execstr` instead of `evstr`, whenever possible.
 * Use `tokens` instead of `strsplit`, whenever possible.
 * Use `matrix(A,length(A),1)` instead of `A(:)`, whenever possible.
+* Use `A.B` instead of `A("B")`, whenever possible.
 
 ### Predefined (and Protected) Variables Unique to Balisc
 - **`%balisc`**
