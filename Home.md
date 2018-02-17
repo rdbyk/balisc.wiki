@@ -26,4 +26,4 @@
 - **`isprotected`**, **`protect`**, **`unprotect`**
 
    - Provide an interface to the protection mechanism of arbitrary variables
-   - Currently they are rather supplement to `predef` than a replacement of it 
+   - Currently they are rather a supplement to `predef` than a replacement of it 
