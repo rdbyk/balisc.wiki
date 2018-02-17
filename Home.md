@@ -21,3 +21,9 @@
 
    - Useful to check whether it is _Balisc_, e.g. use `exists("%balisc")`.
    - Returns a single integer (e.g. `0`), which indicates the version of _Balisc_
+
+### Functions Unique to Balisc
+- **`isprotected`**, **`protect`**, **`unprotect`**
+
+   - Provide an interface to the protection mechanism of arbitrary variables
+   - Currently they are rather supplement to `predef` than a replacement of it 
