@@ -28,4 +28,4 @@
 - **`isprotected`**, **`protect`**, **`unprotect`**
 
    - Provide an interface to the protection mechanism of arbitrary variables
-   - Currently they are rather a supplement to `predef` than a replacement of it 
+   - They supersede `predef` and are easy to use (cf. [#420](https://github.com/rdbyk/balisc/pull/420))
