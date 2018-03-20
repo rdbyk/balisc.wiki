@@ -17,6 +17,7 @@
 * Use `size(x)==1` instead of `isscalar(x)`, whenever possible.
 * Use `A=[]` instead of `A(:)=[]`, whenever possible.
 * Use `.*` and `./` instead `*` of `/` for integer types, whenever possible.
+* Use `S.x` instead of `S("x")` or `getfield("x",S)`, whenever possible.
 
 ### Predefined (and Protected) Variables Unique to Balisc
 - **`%balisc`**
