@@ -12,12 +12,11 @@
 * Use `execstr` instead of `evstr`, whenever possible.
 * Use `tokens` instead of `strsplit`, whenever possible.
 * Use `matrix(A,length(A),1)` instead of `A(:)`, whenever possible.
-* Use `A.B` instead of `A("B")`, whenever possible.
+* Use `A.B` instead of `A("B")` or `getfield("B",A)`, whenever possible.
 * Use `ones(m,n).*.A` instead of `repmat(A,m,n)`, whenever possible.
 * Use `size(x)==1` instead of `isscalar(x)`, whenever possible.
 * Use `A=[]` instead of `A(:)=[]`, whenever possible.
 * Use `.*` and `./` instead `*` of `/` for integer types, whenever possible.
-* Use `S.x` instead of `S("x")` or `getfield("x",S)`, whenever possible.
 
 ### Predefined (and Protected) Variables Unique to Balisc
 - **`%balisc`**
