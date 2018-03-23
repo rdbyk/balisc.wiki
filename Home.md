@@ -18,6 +18,16 @@
 * Use `A=[]` instead of `A(:)=[]`, whenever possible.
 * Use `.*` and `./` instead `*` of `/` for integer types, whenever possible.
 
+### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
+1. `%t./%f`
+2. `1./int8(0)`
+3. `sleep 1`
+4. `sparse(1,1)`
+5. `triu([%s+%i,1;1,1])`
+6. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
+
+_to be continued ..._
+
 ### Predefined (and Protected) Variables Unique to Balisc
 - **`%balisc`**
 
