@@ -20,11 +20,15 @@
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `%t./%f`
-2. `1./int8(0)`
-3. `sleep 1`
+2. `sleep 1`
+3. `1./int8(0)`
 4. `sparse(1,1)`
+5. `mprintf("%%")`
+6. `msprintf("%%")`
 5. `triu([%s+%i,1;1,1])`
-6. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
+6. `strsubst("","","","r")`
+6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
+7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 
 _to be continued ..._
 
