@@ -17,6 +17,9 @@
 * Use `size(x)==1` instead of `isscalar(x)`, whenever possible.
 * Use `A=[]` instead of `A(:)=[]`, whenever possible.
 * Use `.*` and `./` instead `*` of `/` for integer types, whenever possible.
+* Use `a & b` instead of `bitand(a,b)`, whenever possible.
+* Use `a | b` instead of `bitor(a,b)`, whenever possible.
+* Use `(a | b) & ~(a & b)` instead of `bitxor(a,b)`, whenever possible.
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `%t./%f`
