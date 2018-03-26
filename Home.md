@@ -32,6 +32,7 @@
 6. `strsubst("","","","r")`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
+11. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
 
 _to be continued ..._
 
