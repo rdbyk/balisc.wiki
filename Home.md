@@ -30,6 +30,7 @@
 6. `msprintf("%%")`
 5. `triu([%s+%i,1;1,1])`
 6. `strsubst("","","","r")`
+7. `strsubst('aaa','aa','a')`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 11. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
