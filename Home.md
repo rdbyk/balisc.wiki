@@ -29,8 +29,10 @@
 4. `int8(0):0:0`
 5. `mprintf("%%")`
 6. `msprintf("%%")`
+7. `[null(),null()]`
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
+7. `[insert(),insert()]`
 6. `strsubst("","","","r")`
 7. `strsubst('aaa','aa','a')`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
