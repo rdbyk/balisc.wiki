@@ -24,7 +24,9 @@
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `%t./%f`
 2. `sleep 1`
+2. `1:null()`
 3. `1./int8(0)`
+2. `1:insert()`
 4. `sparse(1,1)`
 4. `int8(0):0:0`
 5. `mprintf("%%")`
