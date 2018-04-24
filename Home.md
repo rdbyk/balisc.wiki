@@ -37,6 +37,7 @@
 7. `[insert(),insert()]`
 6. `strsubst("","","","r")`
 7. `strsubst('aaa','aa','a')`
+6. `S=struct();S(2,2)=struct()`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 8. `function f(),ver()(1,2),end;macr2tree(f)`
