@@ -20,6 +20,7 @@
 * Use `a & b` instead of `bitand(a,b)`, whenever possible.
 * Use `a | b` instead of `bitor(a,b)`, whenever possible.
 * Use `(a | b) & ~(a & b)` instead of `bitxor(a,b)`, whenever possible.
+* Use `// Blah Blah` only sparingly (cf. [#488](https://github.com/rdbyk/balisc/issues/488)).
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `%t./%f`
