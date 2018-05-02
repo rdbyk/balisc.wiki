@@ -37,6 +37,7 @@
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
 6. `strsubst("","","","r")`
+9. `s=speye(2,2);s(s==0)=1`
 7. `strsubst('aaa','aa','a')`
 6. `S=struct();S(2,2)=struct()`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
