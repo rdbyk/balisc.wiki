@@ -33,6 +33,7 @@
 4. `sparse(1,1)`
 3. `eye()/eye()`
 3. `eye()\eye()`
+4. `expm(eye())`
 5. `mprintf("%%")`
 6. `msprintf("%%")`
 4. `min(eye(),"r")`
