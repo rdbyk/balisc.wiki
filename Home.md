@@ -35,6 +35,8 @@
 3. `eye()\eye()`
 5. `mprintf("%%")`
 6. `msprintf("%%")`
+4. `min(eye(),"r")`
+4. `max(eye(),"r")`
 7. `[null(),null()]`
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
