@@ -39,6 +39,7 @@
 4. `min(eye(),"r")`
 4. `max(eye(),"r")`
 7. `[null(),null()]`
+5. `ereduc(eye(),1)`
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
