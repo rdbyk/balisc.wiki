@@ -41,6 +41,7 @@
 3. `eye()/eye()`
 3. `eye()\eye()`
 4. `expm(eye())`
+4. `speye(-1,-1)`
 5. `mprintf("%%")`
 6. `msprintf("%%")`
 4. `min(eye(),"r")`
