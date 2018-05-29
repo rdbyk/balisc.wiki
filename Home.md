@@ -49,6 +49,7 @@
 7. `spzeros(-2,-1)`
 7. `[null(),null()]`
 5. `ereduc(eye(),1)`
+5. `sprand(-1,1,.1)`
 4. `cumsum(eye(),"r")`
 4. `cumprod(eye(),"r")`
 5. `triu([%s+%i,1;1,1])`
