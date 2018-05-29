@@ -46,6 +46,7 @@
 6. `msprintf("%%")`
 4. `min(eye(),"r")`
 4. `max(eye(),"r")`
+7. `spzeros(-2,-1)`
 7. `[null(),null()]`
 5. `ereduc(eye(),1)`
 4. `cumsum(eye(),"r")`
