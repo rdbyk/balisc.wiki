@@ -42,6 +42,7 @@
 3. `eye()\eye()`
 4. `expm(eye())`
 4. `speye(-1,-1)`
+5. `if who(),end`
 5. `mprintf("%%")`
 6. `msprintf("%%")`
 4. `min(eye(),"r")`
@@ -50,6 +51,8 @@
 7. `[null(),null()]`
 5. `ereduc(eye(),1)`
 5. `sprand(-1,1,.1)`
+5. `while who(),end`
+6. `for w=who(),end`
 4. `cumsum(eye(),"r")`
 4. `cumprod(eye(),"r")`
 5. `triu([%s+%i,1;1,1])`
