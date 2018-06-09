@@ -14,7 +14,7 @@
 * Use `matrix(A,length(A),1)` instead of `A(:)`, whenever possible.
 * Use `A.B` instead of `A("B")` or `getfield("B",A)`, whenever possible.
 * Use `ones(m,n).*.A` instead of `repmat(A,m,n)`, whenever possible.
-* Use `size(x)==1` instead of `isscalar(x)`, whenever possible.
+* Use `size(x)==1` instead of `isscalar(x)` or `size(x,'*')==1`, whenever possible.
 * Use `A=[]` instead of `A(:)=[]`, whenever possible.
 * Use `.*` and `./` instead `*` of `/` for integer types, whenever possible.
 * Use `a & b` instead of `bitand(a,b)`, whenever possible.
