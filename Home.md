@@ -26,7 +26,7 @@
 * Use `a+imult(b)` instead of `complex(a,b)`, whenever possible.
 * Use `[f,e]=frexp(x)` instead of `[f,e]=log2(x)`, whenever possible.
 * Use `x` instead of `x<>0`, whenever possible.
-* Use `sign(x).*abs(x).^(1./n)` instead of `nthroot(x,n)`, whenever possible.
+* Use `x.^(1./n)` instead of `nthroot(x,n)`, whenever possible.
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `%t./%f`
