@@ -47,6 +47,7 @@
 4. `expm(eye())`
 4. `speye(-1,-1)`
 5. `if who(),end`
+6. `x(0:1)=1;x=2`
 5. `mprintf("%%")`
 6. `msprintf("%%")`
 4. `min(eye(),"r")`
