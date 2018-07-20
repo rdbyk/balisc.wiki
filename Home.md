@@ -70,6 +70,7 @@
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
+7. `write(6,1:3,"(I2)")`
 6. `strsubst("","","","r")`
 9. `s=speye(2,2);s(s==0)=1`
 7. `strsubst('aaa','aa','a')`
