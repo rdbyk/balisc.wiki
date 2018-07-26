@@ -65,6 +65,7 @@
 5. `sprand(-1,1,.1)`
 5. `while who(),end`
 6. `for w=who(),end`
+5. `read(%io(1),1,1)`
 4. `cumsum(eye(),"r")`
 4. `cumprod(eye(),"r")`
 5. `triu([%s+%i,1;1,1])`
