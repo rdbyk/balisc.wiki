@@ -68,6 +68,7 @@
 5. `read(%io(1),1,1)` + [RETURN]
 4. `cumsum(eye(),"r")`
 4. `cumprod(eye(),"r")`
+6. `fromJSON("{""""}")`
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
