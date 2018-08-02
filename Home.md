@@ -68,6 +68,7 @@
 6. `for w=who(),end`
 5. `read(%io(1),1,1)` + [RETURN]
 4. `cumsum(eye(),"r")`
+6. `sprand(1e3,1e3,1)`
 4. `cumprod(eye(),"r")`
 6. `fromJSON("{""""}")`
 5. `triu([%s+%i,1;1,1])`
