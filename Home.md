@@ -66,6 +66,7 @@
 5. `sprand(-1,1,.1)`
 5. `while who(),end`
 6. `for w=who(),end`
+6. `sparse([0 0],1)`
 5. `read(%io(1),1,1)` + [RETURN]
 4. `cumsum(eye(),"r")`
 6. `sprand(1e3,1e3,1)`
