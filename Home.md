@@ -81,6 +81,7 @@
 9. `s=speye(2,2);s(s==0)=1`
 7. `strsubst('aaa','aa','a')`
 6. `S=struct();S(2,2)=struct()`
+7. `L=list();L(2)=insert();L(1)`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 8. `function f(),ver()(1,2),end;macr2tree(f)`
