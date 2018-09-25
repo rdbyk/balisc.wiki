@@ -73,6 +73,7 @@
 6. `sprand(1e3,1e3,1)`
 4. `cumprod(eye(),"r")`
 6. `fromJSON("{""""}")`
+9. `a=struct();a.b=a.b`
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
@@ -85,7 +86,7 @@
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 8. `function f(),ver()(1,2),end;macr2tree(f)`
-11. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
+9. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
 
 _to be continued ..._
 
