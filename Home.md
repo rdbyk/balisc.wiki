@@ -48,6 +48,7 @@
 2. `1:insert()`
 5. `x=[];x()=1`
 6. `x=1;x()=[]`
+5. `printf("")` or `mprintf("")` or `msprintf("")`
 4. `sparse(1,1)`
 3. `eye()/eye()`
 3. `eye()\eye()`
