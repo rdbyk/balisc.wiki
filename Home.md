@@ -86,6 +86,7 @@
 6. `S=struct();S(2,2)=struct()`
 7. `L=list();L(2)=insert();L(1)`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
+9. `x=tlist("x");function %x_s(a),end;-x`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 8. `function f(),ver()(1,2),end;macr2tree(f)`
 9. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
