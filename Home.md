@@ -116,5 +116,7 @@ _to be continued ..._
 - **`funptr`** outdated and useless
 - **`oldEmptyBehaviour`** was annoying, thus completely removed
 - **`otherwise`** undocumented and redundant, use **`else`**
+- **`read_csv`** redundant, use **`csvRead`**
 - **`resume`** redundant, use **`return`**
 - **`switch`** undocumented and redundant, use **`select`**
+- **`write_csv`** redundant, use **`csvWrite`**
