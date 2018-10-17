@@ -106,6 +106,11 @@ _to be continued ..._
    - Provide an interface to the protection mechanism of arbitrary variables
    - They supersede `predef` and are easy to use (cf. [#420](https://github.com/rdbyk/balisc/pull/420))
 
+- **`rmfield`**
+
+- **`void`**
+
+
 ### Functions and Keywords Removed in Balisc
 - **`banner`** useless, nobody needs it
 - **`funptr`** outdated and useless
