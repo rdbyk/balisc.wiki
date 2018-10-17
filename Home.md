@@ -110,6 +110,6 @@ _to be continued ..._
 - **`banner`** useless, nobody needs it
 - **`funptr`** outdated and useless
 - **`oldEmptyBehaviour`** was annoying, thus completely removed
-- **`otherwise`** undocumented and redundant, use **`otherwise`**
+- **`otherwise`** undocumented and redundant, use **`else`**
 - **`resume`** redundant, use **`return`**
 - **`switch`** undocumented and redundant, use **`select`**
