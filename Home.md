@@ -109,4 +109,6 @@ _to be continued ..._
 ### Functions and Keywords Removed in Balisc
 - **`banner`** useless, nobody needs it
 - **`funptr`** outdated and useless
+- **`otherwise`** undocumented and redundant, use **`otherwise`**
 - **`resume`** redundant, use **`return`**
+- **`switch`** undocumented and redundant, use **`select`**
