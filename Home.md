@@ -85,6 +85,7 @@
 7. `strsubst('aaa','aa','a')`
 6. `S=struct();S(2,2)=struct()`
 7. `L=list();L(2)=insert();L(1)`
+8. `u=["a","b"];v(1,:)=u,u(:,:)`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 9. `x=tlist("x");function %x_s(a),end;-x`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
