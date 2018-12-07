@@ -103,10 +103,16 @@ _to be continued ..._
    - Returns a single integer (e.g. `0`), which indicates the version of _Balisc_
 
 ### Functions Unique to Balisc
+- **`fflush`**
+   - Flushes streams opened by `mopen` or `popen`
+
 - **`isprotected`**, **`protect`**, **`unprotect`**
 
    - Provide an interface to the protection mechanism of arbitrary variables
    - They supersede `predef` and are easy to use (cf. [#420](https://github.com/rdbyk/balisc/pull/420))
+
+- **`popen`**
+   - Executes a command and connects a pipe to the corresponding process
 
 - **`rmfield`**
 
