@@ -122,9 +122,11 @@ _to be continued ..._
 ### Functions and Keywords Removed in Balisc
 - **`banner`** useless, nobody needs it
 - **`funptr`** outdated and useless
+- **`getURL`** redundant, use **`http_xxx`** functions
 - **`oldEmptyBehaviour`** was annoying, thus completely removed
 - **`otherwise`** undocumented and redundant, use **`else`**
 - **`read_csv`** redundant, use **`csvRead`**
 - **`resume`** redundant, use **`return`**
+- **`splitURL`**, use **`msscanf`** function to do the job
 - **`switch`** undocumented and redundant, use **`select`**
 - **`write_csv`** redundant, use **`csvWrite`**
