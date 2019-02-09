@@ -92,6 +92,7 @@
 9. `x=tlist("x");function %x_s(a),end;-x`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 8. `function f(),ver()(1,2),end;macr2tree(f)`
+9. `A=ones(1000,1001);for i=1:1e4,try,inv(A),end,end`
 9. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
 
 _to be continued ..._
