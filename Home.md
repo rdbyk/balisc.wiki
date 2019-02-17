@@ -30,7 +30,7 @@
 * Use `a+b*%i` instead of `complex(a,b)` or `a+imult(b)`, whenever possible.
 * Use `A(:,size(A,2):-1:1)` instead of `flipdim(A,2)`, whenever possible.
 
-### "Fifty" Ways to Kill Your Scilab 6.0.2 (and Sometimes even Balisc)
+### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 2. `sleep 1`
 5. `a().b=1`
 2. `atan(1,)`
