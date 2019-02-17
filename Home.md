@@ -30,15 +30,10 @@
 * Use `a+b*%i` instead of `complex(a,b)` or `a+imult(b)`, whenever possible.
 * Use `A(:,size(A,2):-1:1)` instead of `flipdim(A,2)`, whenever possible.
 
-### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
-1. `%t./%f`
+### "Fifty" Ways to Kill Your Scilab 6.0.2 (and Sometimes even Balisc)
 2. `sleep 1`
-3. `eye()\1`
-2. `(1:2):3`
-4. `1:2:3:4`
-2. `min(1,)`
 5. `a().b=1`
-2. `1:null()`
+2. `atan(1,)`
 4. `cell(-1)`
 4. `sin{1}=1`
 3. `1.*.eye()`
@@ -47,43 +42,29 @@
 6. `imult(%s)`
 5. `{1,2}'(1)`
 3. `1./int8(0)`
-2. `1:insert()`
-5. `x=[];x()=1`
+3. `int8(0).\1`
 6. `x=1;x()=[]`
-5. `printf("")` or `mprintf("")` or `msprintf("")`
-4. `sparse(1,1)`
 3. `eye()/eye()`
 3. `eye()\eye()`
 4. `expm(eye())`
-5. `p=%s;p{1}=1`
-6. `s="";s{1}=1`
 4. `{list()(:)}`
-4. `speye(-1,-1)`
 5. `if who(),end`
-6. `x(0:1)=1;x=2`
-5. `mprintf("%%")`
-6. `msprintf("%%")`
 4. `min(eye(),"r")`
 4. `max(eye(),"r")`
-7. `spzeros(-2,-1)`
 7. `[null(),null()]`
 5. `ereduc(eye(),1)`
 5. `sprand(-1,1,.1)`
 5. `while who(),end`
 6. `for w=who(),end`
-6. `sparse([0 0],1)`
-5. `read(%io(1),1,1)` + [RETURN]
 4. `cumsum(eye(),"r")`
 6. `sprand(1e3,1e3,1)`
 4. `cumprod(eye(),"r")`
 6. `fromJSON("{""""}")`
-9. `a=struct();a.b=a.b`
 5. `triu([%s+%i,1;1,1])`
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
 7. `write(6,1:3,"(I2)")`
 6. `strsubst("","","","r")`
-9. `s=speye(2,2);s(s==0)=1`
 7. `strsubst('aaa','aa','a')`
 6. `S=struct();S(2,2)=struct()`
 7. `L=list();L(2)=insert();L(1)`
@@ -91,9 +72,7 @@
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 9. `x=tlist("x");function %x_s(a),end;-x`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
-8. `function f(),ver()(1,2),end;macr2tree(f)`
 9. `A=ones(1000,1001);for i=1:1e4,try,inv(A),end,end`
-9. `a={%s};p=TMPDIR+"/a.sod";save(p,"a");listvarinfile(p)`
 
 _to be continued ..._
 
