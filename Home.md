@@ -31,7 +31,7 @@
 * Use `A(:,size(A,2):-1:1)` instead of `flipdim(A,2)`, whenever possible.
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
-2. `sleep 1`
+1. `sleep 1`
 5. `a().b=1`
 2. `atan(1,)`
 4. `cell(-1)`
@@ -44,6 +44,7 @@
 3. `1./int8(0)`
 3. `int8(0).\1`
 6. `x=1;x()=[]`
+5. `a(list())=1`
 3. `eye()/eye()`
 3. `eye()\eye()`
 4. `expm(eye())`
