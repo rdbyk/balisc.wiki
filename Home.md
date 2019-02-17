@@ -72,6 +72,7 @@
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 9. `x=tlist("x");function %x_s(a),end;-x`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
+9. `deff('f(a,b)','plot2d(a,a,style=b)'),f(1,)`
 9. `A=ones(1000,1001);for i=1:1e4,try,inv(A),end,end`
 
 _to be continued ..._
