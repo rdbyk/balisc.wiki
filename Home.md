@@ -75,6 +75,7 @@
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
 9. `deff('f(a,b)','plot2d(a,a,style=b)'),f(1,)`
 9. `A=ones(1000,1001);for i=1:1e4,try,inv(A),end,end`
+9. `C{1}=null();save("/tmp/T","C");clear("C");load("/tmp/T")`
 
 _to be continued ..._
 
