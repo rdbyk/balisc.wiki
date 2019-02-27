@@ -57,6 +57,7 @@
 5. `sprand(-1,1,.1)`
 5. `while who(),end`
 6. `for w=who(),end`
+5. `isvector(list())`
 4. `cumsum(eye(),"r")`
 6. `sprand(1e3,1e3,1)`
 4. `cumprod(eye(),"r")`
