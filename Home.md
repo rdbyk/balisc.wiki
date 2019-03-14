@@ -60,6 +60,7 @@
 5. `isvector(list())`
 4. `cumsum(eye(),"r")`
 6. `sprand(1e3,1e3,1)`
+5. `sparse([1 0.5],1)`
 4. `cumprod(eye(),"r")`
 6. `fromJSON("{""""}")`
 5. `triu([%s+%i,1;1,1])`
