@@ -67,6 +67,7 @@
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
 7. `write(6,1:3,"(I2)")`
+5. `s.a=1;getfield("b",s)`
 6. `strsubst("","","","r")`
 7. `strsubst('aaa','aa','a')`
 6. `S=struct();S(2,2)=struct()`
