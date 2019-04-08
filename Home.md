@@ -52,6 +52,7 @@
 5. `if who(),end`
 4. `min(eye(),"r")`
 4. `max(eye(),"r")`
+7. `struct("a",{})`
 7. `[null(),null()]`
 5. `ereduc(eye(),1)`
 5. `sprand(-1,1,.1)`
