@@ -109,11 +109,11 @@ _to be continued ..._
 
 ### Removed Functions and Keywords
 
-#### Balisc 2 ####
+#### Balisc 1 ####
 - **`getscilabkeywords`** redundant, use **`isprotected`**, **`librarieslist`**, **`libraryinfo`**, ...
 - **`predef`** had limited functionality, use **`isprotected`**, **`protect`**, **`unprotect`**
 
-#### Balisc 1 ####
+#### Balisc 0 ####
 - **`banner`** useless, nobody needs it
 - **`funptr`** outdated and useless
 - **`getURL`** redundant, use **`http_xxx`** functions
