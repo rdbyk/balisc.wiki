@@ -30,6 +30,7 @@
 * Use `a+b*%i` instead of `complex(a,b)` or `a+imult(b)`, whenever possible.
 * Use `A(:,size(A,2):-1:1)` instead of `flipdim(A,2)`, whenever possible.
 * Use `A==B` instead of `isequal(A,B)`, whenever possible.
+* Use `list(A(:),B(:))` instead of `lstcat(A,B)`, whenever possible.
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `sleep 1`
