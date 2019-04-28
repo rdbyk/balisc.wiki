@@ -96,6 +96,8 @@ _to be continued ..._
 - **`fflush`**
    - Flushes streams opened by `mopen` or `popen`
 
+- **`funref`**
+
 - **`isprotected`**, **`protect`**, **`unprotect`**
 
    - Provide an interface to the protection mechanism of arbitrary variables
@@ -110,6 +112,9 @@ _to be continued ..._
 
 
 ### Removed Functions and Keywords
+
+#### Balisc 2 ####
+- **`lstcat`** was buggy and slow, use **`list`**
 
 #### Balisc 1 ####
 - **`getscilabkeywords`** redundant, use **`isprotected`**, **`librarieslist`**, **`libraryinfo`**, ...
