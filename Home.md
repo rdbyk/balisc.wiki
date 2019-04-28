@@ -70,6 +70,7 @@
 8. `covStart(["a";"b"])`
 7. `[insert(),insert()]`
 7. `write(6,1:3,"(I2)")`
+6. `matrix(1,ones(34,1))`
 5. `s.a=1;getfield("b",s)`
 6. `strsubst("","","","r")`
 6. `permute([2,2],40:-1:1)`
