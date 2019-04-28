@@ -72,6 +72,7 @@
 7. `write(6,1:3,"(I2)")`
 5. `s.a=1;getfield("b",s)`
 6. `strsubst("","","","r")`
+6. `permute([2,2],40:-1:1)`
 7. `strsubst('aaa','aa','a')`
 6. `S=struct();S(2,2)=struct()`
 7. `L=list();L(2)=insert();L(1)`
