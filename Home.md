@@ -81,6 +81,7 @@
 7. `L=list();L(2)=insert();L(1)`
 8. `u=["a","b"];v(1,:)=u,u(:,:)`
 8. `gcf().color_map=rand(2e6,3)`
+5. `a=struct("b",null());a.b=a.b`
 6. `surf(1:2e3,1:2e3,(1:2e3)'*(1:2e3))`
 9. `x=tlist("x");function %x_s(a),end;-x`
 7. `f=gcf();xdel();save(TMPDIR+"/f.sod","f")`
