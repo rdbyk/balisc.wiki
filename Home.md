@@ -114,6 +114,8 @@ _to be continued ..._
 
 - **`rmfield`**
 
+- **`typecast`**
+
 - **`void`**
 
 
