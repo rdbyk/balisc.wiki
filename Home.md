@@ -116,6 +116,8 @@ _to be continued ..._
 
 - **`rmfield`**
 
+- **`swapbytes`**
+
 - **`typecast`**
 
 - **`void`**
