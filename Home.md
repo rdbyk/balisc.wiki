@@ -75,6 +75,7 @@
 7. `write(6,1:3,"(I2)")`
 6. `matrix(1,ones(34,1))`
 5. `s.a=1;getfield("b",s)`
+7. `saveafterncommands(1)`
 6. `strsubst("","","","r")`
 6. `permute([2,2],40:-1:1)`
 7. `strsubst('aaa','aa','a')`
