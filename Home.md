@@ -32,6 +32,7 @@
 * Use `A==B` instead of `isequal(A,B)`, whenever possible.
 * Use `list(A(:),B(:))` instead of `lstcat(A,B)`, whenever possible.
 * Use `a:(b-a)/(n-1):b` instead of `linspace(a,b,n)`, whenever possible.
+* Use `strrchr(file,'.') instead of 'fileparts(file,'extension')`, whenever possible.
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `sleep 1`
