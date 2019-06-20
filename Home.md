@@ -106,6 +106,12 @@ _to be continued ..._
 
 - **`funref`**
 
+- **`intmax`**
+   - Return the largest integer that can be represented in an integer type.
+
+- **`intmin`**
+   - Return the smallest integer that can be represented in an integer type.
+
 - **`isprotected`**, **`protect`**, **`unprotect`**
 
    - Provide an interface to the protection mechanism of arbitrary variables
