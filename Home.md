@@ -136,7 +136,7 @@ _to be continued ..._
 #### Balisc 2 ####
 - **`lstcat`** was buggy and slow, use **`list`**
 - **`bitstring`** is a very specialized function and is (now) redundant
-   - e.g. use `dec2base(typecast(%pi,'uint64',64)` of `bitstring(%pi)`
+   - e.g. use `dec2base(typecast(%pi,'uint64'),2,64)` instead of `bitstring(%pi)`
 
 #### Balisc 1 ####
 - **`getscilabkeywords`** redundant, use **`isprotected`**, **`librarieslist`**, **`libraryinfo`**, ...
