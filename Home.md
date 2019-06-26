@@ -35,6 +35,7 @@
 * Use `strrchr(file,'.') instead of 'fileparts(file,'extension')`, whenever possible.
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
+1. `{1:$}`
 1. `sleep 1`
 5. `a().b=1`
 2. `atan(1,)`
