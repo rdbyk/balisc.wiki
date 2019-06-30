@@ -105,13 +105,16 @@ _to be continued ..._
 - **`fflush`**
    - Flushes streams opened by `mopen` or `popen`
 
+- **`flintmax`**
+   - Return the largest integer that can be represented consecutively in a floating point value
+
 - **`funref`**
 
 - **`intmax`**
-   - Return the largest integer that can be represented in an integer type.
+   - Return the largest integer that can be represented in an integer type
 
 - **`intmin`**
-   - Return the smallest integer that can be represented in an integer type.
+   - Return the smallest integer that can be represented in an integer type
 
 - **`isprotected`**, **`protect`**, **`unprotect`**
 
