@@ -36,6 +36,7 @@
 
 ### "Fifty" Ways to Kill Your Scilab 6.x (and Sometimes even Balisc)
 1. `{1:$}`
+2. `~who()`
 1. `sleep 1`
 5. `a().b=1`
 6. `1|who()`
