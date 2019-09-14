@@ -127,6 +127,9 @@ _to be continued ..._
 
 - **`macrofile`**
 
+- **`outer`**
+   - Move or create a variable to or in the outer (previous) scope 
+
 - **`popen`**
    - Executes a command and connects a pipe to the corresponding process
 
