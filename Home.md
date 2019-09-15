@@ -112,6 +112,8 @@ _to be continued ..._
 - **`flintmax`**
    - Return the largest integer that can be represented consecutively in a floating point value
 
+- **`funname`**
+
 - **`funref`**
 
 - **`intmax`**
