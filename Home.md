@@ -61,6 +61,7 @@
 4. `{list()(:)}`
 5. `if who(),end`
 3. `A=1;A(1,%nan)`
+6. `for i=1:$,end`
 4. `min(eye(),"r")`
 4. `max(eye(),"r")`
 7. `struct("a",{})`
