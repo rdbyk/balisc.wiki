@@ -117,6 +117,9 @@ _to be continued ..._
 
 - **`funref`**
 
+- **`inner`**
+   - Move or create a variable to or in the inner (current) scope 
+
 - **`intmax`**
    - Return the largest integer that can be represented in an integer type
 
