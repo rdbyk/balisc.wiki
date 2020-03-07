@@ -108,7 +108,7 @@ _to be continued ..._
 - **`–`**
 
    - Shorthand for `void()`
-   - Ignore outputs of functions, e.g. `[-,b]=frexp(7.93)` (cf. [#1003](https://github.com/rdbyk/balisc/pull/1003))
+   - Ignore outputs of functions, e.g. `[–,b]=frexp(7.93)` (cf. [#1003](https://github.com/rdbyk/balisc/pull/1003))
 
 ### Functions Unique to Balisc
 - **`fflush`**
