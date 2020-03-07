@@ -105,6 +105,10 @@ _to be continued ..._
 
    - Useful to check whether it is _Balisc_, e.g. use `exists("%balisc")`.
    - Returns a single integer (e.g. `0`), which indicates the version of _Balisc_
+- **`–`**
+
+   - Shorthand for `void()`
+   - Ignore outputs of functions, e.g. `[-,b]=frexp(7.93)` (cf. [#1003](https://github.com/rdbyk/balisc/pull/1003))
 
 ### Functions Unique to Balisc
 - **`fflush`**
