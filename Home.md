@@ -111,6 +111,7 @@ _to be continued ..._
    - Ignore outputs of functions, e.g. `[–,b]=frexp(7.93)` (cf. [#1003](https://github.com/rdbyk/balisc/pull/1003))
 
 ### Functions Unique to Balisc
+- **`bitpack`**, **`bitunpack`**
 - **`fflush`**
    - Flushes streams opened by `mopen` or `popen`
 
