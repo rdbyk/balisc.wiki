@@ -112,6 +112,8 @@ _to be continued ..._
 
 ### Functions Unique to Balisc
 - **`bitpack`**, **`bitunpack`**
+- **`errmsgs`**
+   - Returns predefined error messages and associated error numbers
 - **`fflush`**
    - Flushes streams opened by `mopen` or `popen`
 
